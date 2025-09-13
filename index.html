@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Intelligent Campus Information System</h1>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showSection('home')">Home</a></li>
+                <li><a href="#" onclick="showSection('schedules')">Academic Schedules</a></li>
+                <li><a href="#" onclick="showSection('facilities')">Facility Timings</a></li>
+                <li><a href="#" onclick="showSection('events')">Campus Events</a></li>
+                <li><a href="#" onclick="showSection('chatbot')">Chatbot</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="section active">
+            <h2>Welcome to Our Campus</h2>
+            <p>Use the navigation to explore information or chat with our AI assistant.</p>
+        </section>
+        <section id="schedules" class="section">
+            <h2>Academic Schedules</h2>
+            <p>Here are the current academic schedules:</p>
+            <ul>
+                <li>Monday - Friday: 8:00 AM - 5:00 PM</li>
+                <li>Classes start at 9:00 AM</li>
+                <li>Lunch break: 12:00 PM - 1:00 PM</li>
+            </ul>
+        </section>
+        <section id="facilities" class="section">
+            <h2>Facility Timings</h2>
+            <p>Facility hours:</p>
+            <ul>
+                <li>Library: 8:00 AM - 10:00 PM</li>
+                <li>Gym: 6:00 AM - 10:00 PM</li>
+                <li>Cafeteria: 7:00 AM - 9:00 PM</li>
+            </ul>
+        </section>
+        <section id="events" class="section">
+            <h2>Campus Events</h2>
+            <p>Upcoming events:</p>
+            <ul>
+                <li>Orientation: September 1st</li>
+                <li>Career Fair: September 15th</li>
+                <li>Sports Day: October 10th</li>
+            </ul>
+        </section>
+        <section id="chatbot" class="section">
+            <h2>AI Chatbot</h2>
+            <div id="chat-container">
+                <div id="chat-history"></div>
+                <input type="text" id="chat-input" placeholder="Ask me anything about the campus...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
